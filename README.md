@@ -33,7 +33,7 @@ npm install @reduxjs/toolkit react-redux
 
 ---
 
-## 2️⃣ Create the Store
+#### Create the Store
 
 **File:** `src/redux/store.ts`
 

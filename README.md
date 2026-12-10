@@ -1,4 +1,4 @@
-#### Redux Toolkit + RTK Query Setup in Next.js/React
+#### Redux Toolkit + RTK Query Setup in Next.js/React ####
 
 This README will guide you through integrating **Redux Toolkit** and **RTK Query** into your Next.js or React project.
 

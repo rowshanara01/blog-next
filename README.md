@@ -75,7 +75,7 @@ export default Providers;
 
 #### 4️⃣ Wrap the Root Layout ####
 
-**** File **** `src/app/layout.tsx`
+**** File **** `src/app/layout.tsx` ****
 
 ```tsx
 import Providers from "@/lib/Providers";

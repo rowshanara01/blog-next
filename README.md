@@ -4,7 +4,7 @@ This README will guide you through integrating **Redux Toolkit** and **RTK Query
 
 ---
 
-## 📂 Folder Structure
+#### Folder Structure
 
 ```
 src/

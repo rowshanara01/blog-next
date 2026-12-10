@@ -35,7 +35,7 @@ npm install @reduxjs/toolkit react-redux
 
 #### Create the Store ####
 
-**** File:** `src/redux/store.ts`
+**** File: **** `src/redux/store.ts`
 
 ```ts
 import { configureStore } from '@reduxjs/toolkit';

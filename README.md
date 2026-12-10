@@ -73,7 +73,7 @@ export default Providers;
 
 ---
 
-## 4️⃣ Wrap the Root Layout
+#### 4️⃣ Wrap the Root Layout
 
 **File:** `src/app/layout.tsx`
 

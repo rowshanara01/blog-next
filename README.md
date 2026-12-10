@@ -102,7 +102,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
 ---
 
-## 5️⃣ Configure `baseApi` with RTK Query
+##33 5️⃣ Configure `baseApi` with RTK Query
 
 **File:** `src/redux/api/baseApi.ts`
 

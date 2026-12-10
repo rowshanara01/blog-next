@@ -23,7 +23,7 @@ src/
 
 ---
 
-#### Install Dependencies
+#### Install Dependencies ####
 
 Run the following command:
 

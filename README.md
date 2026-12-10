@@ -51,7 +51,7 @@ export type AppDispatch = typeof store.dispatch;
 
 ---
 
-###3 3️⃣ Create a Provider Component ####
+#### 3️⃣ Create a Provider Component ####
 
 **File:** `src/lib/Providers.tsx`
 
